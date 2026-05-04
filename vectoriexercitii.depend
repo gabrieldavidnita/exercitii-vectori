@@ -1,0 +1,11 @@
+# depslib dependency file v1.0
+1777305541 source:c:\mycode\initiere\vectoriexercitii\main.cpp
+	"solutii.h"
+
+1777305553 c:\mycode\initiere\vectoriexercitii\solutii.h
+	"functii.h"
+
+1777305661 c:\mycode\initiere\vectoriexercitii\functii.h
+	<iostream>
+	<fstream>
+
